@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://johnnyparagoso.com.ph/sitemap.xml
